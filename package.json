@@ -30,7 +30,7 @@
   "devDependencies": {
     "@axe-core/playwright": "^4.13.0",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.63.0",
+    "@playwright/test": "^1.65.1",
     "@vitejs/plugin-react": "^6.1.1",
     "eslint": "^10.12.0",
     "eslint-plugin-react-hooks": "^7.1.1",
